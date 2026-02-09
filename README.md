@@ -1,7 +1,7 @@
 ## Required Installations:
 1. [Ruby](https://www.ruby-lang.org/documentation/installation/)
 	
-2. [Ruby on Rails](https://guides.rubyonrails.org/install_ruby_on_rails.html)
+2. [Ruby on Rails](https://guides.rubyonrails.org/install_ruby_on_rails.html#installing-rails)
 
 3. [PostgreSQL](https://www.postgresql.org/download/)
 
