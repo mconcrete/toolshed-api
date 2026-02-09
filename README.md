@@ -8,30 +8,26 @@
 
 
 ## Project Configurations:
-1. Clone 'rails-crud' project to 'your destination'
-```
-cd 'your destination'
-git clone https://github.com/sfarrukh/rails-crud.git
-```
+1. Clone 'toolshed-api' project to 'your destination'
 
 2. Install bundle
 ```
-cd 'rails-crud'
+cd 'toolshed-api'
 bundle install
 ```
 
-4. Copy the .env.example file and fill in with your credentials
+3. Copy the .env.example file and fill in with your credentials
 ```
 rails db:migrate
 ```
 
-3. Change username/password in 'rails-crud/config/database.yml' to match your mysql database username/password:
+4. Change username/password in 'rails-crud/config/database.yml' to match your mysql database username/password:
 ```ruby
 username: 'your username'
 password: 'your password'
 ```
 
-4. Run migrations for the project to build its tables on sakila database:
+5. Run migrations for the project to build its tables on sakila database:
 ```
 rails db:migrate
 ```
