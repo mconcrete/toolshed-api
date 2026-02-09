@@ -1,11 +1,9 @@
 ## Required Installations:
-1. [Ruby](https://www.ruby-lang.org/en/downloads/)
+1. [Ruby](https://www.ruby-lang.org/documentation/installation/)
 	
-2. Ruby on Rails Framwork. From terminal/cmd:
-```
-gem install rails
-```
-3. [PostgreSQL Server](https://dev.mysql.com/downloads/mysql/)
+2. [Ruby](https://guides.rubyonrails.org/install_ruby_on_rails.html)
+
+3. [PostgreSQL](https://www.postgresql.org/download/)
 
 
 
