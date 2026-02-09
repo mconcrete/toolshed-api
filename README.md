@@ -44,4 +44,4 @@ rails start
 ```
 
 7. Open your browser, navigate to:
-* 'localhost:4200' 
+* 'localhost:3000' 
