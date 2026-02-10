@@ -12,13 +12,12 @@
 
 2. Install bundle
 ```
-cd 'toolshed-api'
 bundle install
 ```
 
 3. Copy the .env.example file and fill in with your credentials
 
-4. Run migrations for the project to build its tables on sakila database:
+4. Run migrations for the project to build its tables:
 ```
 rails db:migrate
 ```
