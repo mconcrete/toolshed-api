@@ -26,6 +26,3 @@ rails db:migrate
 ```
 rails start
 ```
-
-6. Open your browser, navigate to:
-* 'localhost:3000' 
